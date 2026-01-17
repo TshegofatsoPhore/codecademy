@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <nav>
-      <h2 id="logo">Tshegofatso Phore</h2>
+      <h1 id="logo">Tshegofatso Phore</h1>
       <ul>
         <li class="nav-items"><a href="#about">About Me</a></li>
         <li class="nav-items"><a href="#projects">Projects</a></li>
         <li class="nav-items"><a href="#skills">Skills</a></li>
-        <li class="nav-items"><a href="#contact">Contact</a></li>
+        <li class="nav-items"><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
 
@@ -21,19 +21,53 @@
       <section id="about">
         <div class="about-container">
           <div class="about-text">
-            <h1>About Me</h1>
+            <h2>About Me</h2>
             <p>
               Hello! I'm Tshegofatso Phore, a passionate web developer with a knack for creating dynamic and responsive web applications. With a strong foundation in HTML, CSS, and JavaScript, I enjoy bringing ideas to life in the digital world.
             </p>
+
+            <p>I am also a practicing visual artist who specialises in printmaking, painting and smoke drawings. I have been working as a professional artist for almost a decade now.</p>
           </div>
           <div class="about-image">
             <img src="profile.jpg" alt="Tshegofatso Phore" />
           </div>
         </div>
       </section>
-      <section id="projects"></section>
-      <section id="skills"></section>
-      <section id="contact"></section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <h3 id="project1" role="button">Rock-paper-scissors</h3>
+        <div class="projects rock-paper">
+          <img src="rock-paper-scissors.png" alt="Rock Paper Scissors Game Screenshot" />
+          <p>Rock, Paper, Scissors is a simple hand game for two players where each person simultaneously forms one of three shapes: Rock (closed fist), Paper (flat hand), or Scissors (fist with index and middle fingers extended in a 'V'). The rules are: Rock crushes Scissors, Scissors cuts Paper, and Paper covers Rock, with the goal to pick the gesture that beats the opponent's choice, often played by saying "Rock, Paper, Scissors, Shoot!" and revealing on "Shoot".</p>
+        </div>
+
+        <h3 id="project2" role="button">Calculator App</h3>
+        <div class="projects calculator-app">
+          <img src="calculator.jpg" alt="Calculator App Screenshot" />
+          <p>This is a simple calculator application that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. It features a user-friendly interface with buttons for digits and operations, allowing users to input numbers and see results instantly.</p>
+        </div>
+
+        <h3 id="project3" role="button" >Coin flip</h3>
+        <div class="projects coin-flip">
+          <img src="coin-flip.png" alt="Coin Flip App Screenshot" />
+          <p>The Coin Flip app simulates the flipping of a coin, providing users with a random outcome of either "Heads" or "Tails" each time they tap the flip button. It's a fun and simple way to make decisions or settle bets.</p>
+        </div>
+      </section>
+      
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+          <ul>
+            <li><img src="html5.jpg" alt="HTML5" /></li>
+            <li><img src="css3.jpg" alt="CSS3" /></li>
+            <li><img src="JavaScript.jpg" alt="JavaScript"/></li>
+            <li><img src="responsive-web-design.jpg" alt="responsive web design" /></li>
+            <li><img src="git-bash.jpg" alt="Git bash" /></li>
+            <li><img src="github.jpg" alt="GitHub" /></li>
+          </ul>
+        </div>
+      </section>
     </main>
     <script src="script.js"></script>
   </body>

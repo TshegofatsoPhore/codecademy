@@ -1,0 +1,125 @@
+body {
+  margin: 7px 200px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:#1B2E2B;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+li {
+  list-style-type: none;
+  display: inline;
+  font-weight: bold;
+  padding-left: 1.4rem;
+}
+
+a {
+  text-decoration: none;
+  color: #1B2E2B;
+}
+
+a:hover {
+  color: #3E6B6A;
+}
+
+.about-container {
+  display: flex;
+  justify-content: start ;
+}
+
+.about-text {
+  width: 500px;
+}
+
+.about-image {
+  width: 280px;
+  height: auto;
+  padding: 20px;
+}
+
+.about-image img {
+  width: 100%;
+}
+
+.rock-paper, .calculator-app, .coin-flip {
+  display: none;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+li img {
+  width: 40px;
+  height: 40px;
+}
+
+h3 {
+  cursor: pointer;
+}
+
+h3:hover {
+  color: #3E6B6A;
+}
+
+@media screen and (max-wdth: 768px) {
+  body {
+    margin: 7px 140px;
+  }
+
+  .about-text {
+    width: 300px;
+  }
+
+  .about-image {
+    width: 200px;
+  }
+
+  li img {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+
+  body {
+    margin: 7px 40px;
+  }
+
+  nav {
+    display: block;
+    align-items: flex-start;
+  }
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+
+  .about-image {
+    width: 100%;
+    padding: 0;
+  }
+
+  li {
+    display: block;
+    padding: 10px 0;
+  }
+
+  li img {
+    width: 10px;
+    height: 10px;
+  }
+  
+}
